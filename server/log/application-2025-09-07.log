@@ -1,0 +1,121 @@
+2025-09-07 19:15:07:191 INFO :  Kết nối MongoDB thành công 
+2025-09-07 19:15:07:196 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-07 19:15:14:343 INFO :  Đăng nhập thành công cho email: duym2k4@gmail.com 
+2025-09-07 19:15:15:419 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:15:15:450 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 19:15:15:453 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 19:15:15:455 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 19:15:15:464 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:15:15:477 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:15:15:490 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 19:15:15:498 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 19:19:08:811 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 19:19:10:256 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 19:19:10:765 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 19:19:12:258 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 19:19:13:877 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 19:19:20:442 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 19:23:46:530 INFO :  Kết nối MongoDB thành công 
+2025-09-07 19:23:46:533 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-07 19:23:54:987 INFO :  Đăng nhập thành công cho email: duym2k4@gmail.com 
+2025-09-07 19:23:56:075 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:23:56:121 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 19:23:56:128 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:23:56:138 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 19:23:56:141 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 19:23:56:211 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:23:56:220 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 19:23:56:230 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 19:24:44:456 WARN :  Từ chối truy cập: Không có header Authorization 
+2025-09-07 19:24:51:816 WARN :  Từ chối truy cập: Không có header Authorization 
+2025-09-07 19:25:33:361 WARN :  Từ chối truy cập: Không có header Authorization 
+2025-09-07 19:25:36:956 WARN :  Từ chối truy cập: Không có header Authorization 
+2025-09-07 19:36:13:555 INFO :  Kết nối MongoDB thành công 
+2025-09-07 19:36:13:558 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-07 19:36:20:792 INFO :  Đăng nhập thành công cho email: duym2k4@gmail.com 
+2025-09-07 19:37:52:975 INFO :  Đăng nhập thành công cho email: duym2k4@gmail.com 
+2025-09-07 19:53:14:440 INFO :  Đăng nhập thành công cho email: duym2k4@gmail.com 
+2025-09-07 19:54:20:819 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:54:20:878 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:54:20:883 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 19:54:20:885 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 19:54:20:889 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 19:54:21:136 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 19:54:21:169 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 19:54:21:178 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:17:08:848 INFO :  Kết nối MongoDB thành công 
+2025-09-07 23:17:08:853 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-07 23:17:15:767 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:17:15:794 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:17:15:796 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:17:15:801 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:17:15:809 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:17:15:822 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:17:15:832 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:17:15:841 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:17:26:139 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:17:26:158 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:17:26:163 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:17:26:165 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:17:26:167 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:17:26:182 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:17:26:194 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:17:26:204 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:18:21:892 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:18:21:927 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:18:21:928 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:18:21:930 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:18:21:931 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:18:21:944 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:18:21:953 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:18:21:962 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:18:29:026 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:18:29:043 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:18:29:047 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:18:29:048 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:18:29:050 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:18:29:062 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:18:29:073 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:18:29:081 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:19:01:113 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:19:01:136 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:19:01:141 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:19:01:143 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:19:01:145 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:19:01:181 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:19:01:192 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:19:01:200 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:20:58:123 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:20:58:137 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:20:58:143 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:20:58:146 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:20:58:148 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:20:58:172 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:20:58:180 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:20:58:192 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:37:39:297 INFO :  Kết nối MongoDB thành công 
+2025-09-07 23:37:39:300 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-07 23:37:47:059 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:37:47:086 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:37:47:090 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:37:47:097 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:37:47:101 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:37:47:119 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:37:47:130 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:37:47:140 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:40:14:644 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:40:14:721 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:40:14:724 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:40:14:726 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:40:14:727 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:40:14:969 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:40:15:002 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:40:15:012 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:40:23:421 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:40:23:536 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-07 23:40:23:538 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:40:23:543 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:40:23:548 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-07 23:40:23:834 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-07 23:40:23:891 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-07 23:40:23:900 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 

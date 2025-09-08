@@ -1,0 +1,174 @@
+2025-09-08 00:07:05:283 INFO :  Kết nối MongoDB thành công 
+2025-09-08 00:07:05:286 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-08 00:07:07:090 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 00:07:07:133 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 00:07:07:136 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 00:07:07:139 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 00:07:07:147 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 00:07:07:306 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 00:07:07:322 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 00:07:07:331 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 00:07:24:523 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 00:07:24:540 WARN :  Lỗi validation tạo ngân hàng: Số điện thoại không hợp lệ 
+2025-09-08 00:07:48:599 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 00:07:48:618 INFO :  Tạo ngân hàng thành công: 68bdbbe4d78b0ff089333d53 - 123 
+2025-09-08 00:07:48:637 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 00:07:48:665 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 00:07:48:668 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 00:07:48:671 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 00:07:48:673 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 00:08:17:012 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 00:08:17:033 ERROR :  Lỗi tạo ATM: Can't extract geo keys: { _id: ObjectId('68bdbc01d78b0ff089333d60'), DiaChi: "123", TinhTrang: "HOAT_DONG", Sdt: "0854060604", HinhAnh: null, KinhDo: 105.091782, ViDo: 9.978994999999999, MaNH: ObjectId('68bdbbe4d78b0ff089333d53'), Ngay: new Date(1757264897017), createdAt: new Date(1757264897019), updatedAt: new Date(1757264897019), __v: 0 }  geo element must be an array or object: KinhDo: 105.091782 
+2025-09-08 00:08:18:445 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 00:08:18:454 ERROR :  Lỗi tạo ATM: Can't extract geo keys: { _id: ObjectId('68bdbc02d78b0ff089333d64'), DiaChi: "123", TinhTrang: "HOAT_DONG", Sdt: "0854060604", HinhAnh: null, KinhDo: 105.091782, ViDo: 9.978994999999999, MaNH: ObjectId('68bdbbe4d78b0ff089333d53'), Ngay: new Date(1757264898447), createdAt: new Date(1757264898449), updatedAt: new Date(1757264898449), __v: 0 }  geo element must be an array or object: KinhDo: 105.091782 
+2025-09-08 01:05:42:174 INFO :  Kết nối MongoDB thành công 
+2025-09-08 01:05:42:179 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-08 01:05:43:924 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 01:05:44:108 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 01:05:44:113 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 01:05:44:121 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:05:44:133 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:05:44:205 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 01:05:44:215 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:05:44:225 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:06:22:325 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:06:22:360 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:06:22:366 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:06:22:368 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 01:06:22:371 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:06:22:415 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:06:22:428 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:06:22:436 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:16:31:212 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:31:251 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:31:253 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:16:31:263 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 01:16:31:266 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:16:31:452 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:31:466 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:16:31:477 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:16:41:355 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:41:403 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:41:407 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:16:41:413 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:16:41:419 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 01:16:41:455 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:41:466 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:16:41:476 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:16:47:597 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:47:616 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:16:47:621 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:47:623 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:16:47:624 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 01:16:47:876 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:47:888 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:16:47:896 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:16:56:794 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:56:879 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:16:56:885 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:56:887 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:16:56:889 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 01:16:57:125 INFO :  Lấy danh sách ngân hàng thành công: 0/0 ngân hàng 
+2025-09-08 01:16:57:156 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:16:57:165 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:17:44:900 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 01:17:44:915 INFO :  Tạo ngân hàng thành công: 68bdcc4896ca22f4be96f76b - 123 
+2025-09-08 01:17:44:927 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 01:17:44:948 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:17:44:952 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 01:17:44:953 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:17:44:957 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 01:18:11:675 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 01:18:11:687 INFO :  Tạo chi nhánh thành công: 68bdcc6396ca22f4be96f778 - 123 
+2025-09-08 01:18:11:712 INFO :  Lấy danh sách chi nhánh thành công: 1 chi nhánh 
+2025-09-08 01:18:11:737 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 01:18:11:738 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:18:11:741 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 01:18:11:743 INFO :  Lấy danh sách chi nhánh thành công: 1 chi nhánh 
+2025-09-08 01:18:37:561 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 01:18:37:573 ERROR :  Lỗi tạo ATM: Can't extract geo keys: { _id: ObjectId('68bdcc7d96ca22f4be96f788'), DiaChi: "123", TinhTrang: "HOAT_DONG", Sdt: "0854060604", HinhAnh: null, KinhDo: 105.159424, ViDo: 9.976222, MaNH: ObjectId('68bdcc4896ca22f4be96f76b'), Ngay: new Date(1757269117564), createdAt: new Date(1757269117565), updatedAt: new Date(1757269117565), __v: 0 }  geo element must be an array or object: KinhDo: 105.159424 
+2025-09-08 01:18:42:981 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 01:18:42:991 ERROR :  Lỗi tạo ATM: Can't extract geo keys: { _id: ObjectId('68bdcc8296ca22f4be96f78c'), DiaChi: "123", TinhTrang: "HOAT_DONG", Sdt: "0854060604", HinhAnh: null, KinhDo: 105.159424, ViDo: 9.976222, MaNH: ObjectId('68bdcc4896ca22f4be96f76b'), Ngay: new Date(1757269122985), createdAt: new Date(1757269122986), updatedAt: new Date(1757269122986), __v: 0 }  geo element must be an array or object: KinhDo: 105.159424 
+2025-09-08 01:18:57:813 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 01:18:57:819 INFO :  Xóa chi nhánh thành công: 68bdcc6396ca22f4be96f778 
+2025-09-08 01:18:57:830 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:18:57:852 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 01:18:57:855 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 01:18:57:856 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 01:18:57:859 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 07:29:03:028 INFO :  Kết nối MongoDB thành công 
+2025-09-08 07:29:03:035 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-08 07:29:10:306 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:29:10:411 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:29:10:427 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 07:29:10:438 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:29:10:477 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 07:29:10:514 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:29:10:544 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:29:10:568 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 07:29:24:649 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 07:29:24:720 ERROR :  Lỗi tạo ATM: Can't extract geo keys: { _id: ObjectId('68be23640a0f5c8d1e678e0e'), DiaChi: "123", TinhTrang: "HOAT_DONG", Sdt: "0854060604", HinhAnh: null, KinhDo: 105.088528, ViDo: 10.02829, MaNH: ObjectId('68bdcc4896ca22f4be96f76b'), Ngay: new Date(1757291364667), createdAt: new Date(1757291364683), updatedAt: new Date(1757291364683), __v: 0 }  geo element must be an array or object: KinhDo: 105.088528 
+2025-09-08 07:29:41:821 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 07:29:41:847 INFO :  Tạo chi nhánh thành công: 68be23750a0f5c8d1e678e12 - 123 
+2025-09-08 07:29:41:900 INFO :  Lấy danh sách chi nhánh thành công: 1 chi nhánh 
+2025-09-08 07:29:41:960 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:29:41:963 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:29:41:967 INFO :  Lấy danh sách chi nhánh thành công: 1 chi nhánh 
+2025-09-08 07:29:41:978 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 07:32:06:723 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 07:32:06:741 INFO :  Tạo chi nhánh thành công: 68be24060a0f5c8d1e678e22 - 123 
+2025-09-08 07:32:06:778 INFO :  Lấy danh sách chi nhánh thành công: 2 chi nhánh 
+2025-09-08 07:32:06:823 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:32:06:827 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:32:06:839 INFO :  Lấy danh sách chi nhánh thành công: 1 chi nhánh 
+2025-09-08 07:32:06:843 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 07:32:57:077 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:32:57:104 INFO :  Lấy danh sách chi nhánh thành công: 2 chi nhánh 
+2025-09-08 07:32:58:271 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:32:58:290 INFO :  Lấy danh sách chi nhánh thành công: 2 chi nhánh 
+2025-09-08 07:33:01:294 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:33:01:315 INFO :  Lấy danh sách chi nhánh thành công: 2 chi nhánh 
+2025-09-08 07:33:10:265 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 07:33:10:299 INFO :  Xóa chi nhánh thành công: 68be24060a0f5c8d1e678e22 
+2025-09-08 07:33:10:316 INFO :  Lấy danh sách chi nhánh thành công: 1 chi nhánh 
+2025-09-08 07:33:10:358 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:33:10:362 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:33:10:366 INFO :  Lấy danh sách chi nhánh thành công: 1 chi nhánh 
+2025-09-08 07:33:10:374 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 07:33:12:591 INFO :  Xác thực token thành công cho user: 68abbe2a29e27eb27b572432 
+2025-09-08 07:33:12:595 INFO :  Xóa chi nhánh thành công: 68be23750a0f5c8d1e678e12 
+2025-09-08 07:33:12:608 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 07:33:12:643 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 07:33:12:648 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:33:12:651 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:33:12:653 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 07:51:28:847 INFO :  Kết nối MongoDB thành công 
+2025-09-08 07:51:28:853 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-08 07:51:39:733 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:51:39:815 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:51:39:847 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:51:39:856 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 07:51:39:862 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 07:51:40:104 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 07:51:40:128 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 07:51:40:150 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 08:08:01:705 INFO :  Kết nối MongoDB thành công 
+2025-09-08 08:08:01:711 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-08 08:08:04:047 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 08:08:04:131 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 08:08:04:137 INFO :  Lấy danh sách ATM đang hoạt động thành công: 0 ATM 
+2025-09-08 08:08:04:155 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 08:08:04:167 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 08:08:04:475 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 08:08:04:496 INFO :  Lấy danh sách ATM thành công: 0 ATM 
+2025-09-08 08:08:04:516 INFO :  Lấy danh sách chi nhánh thành công: 0 chi nhánh 
+2025-09-08 08:44:26:197 INFO :  Kết nối MongoDB thành công 
+2025-09-08 08:44:26:205 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-08 08:44:29:511 ERROR :  Unhandled error: ENOENT: no such file or directory, stat 'D:\22082006187_PhamNguyenManhDuy\server\public\login.html' Error: ENOENT: no such file or directory, stat 'D:\22082006187_PhamNguyenManhDuy\server\public\login.html'
+2025-09-08 08:46:06:352 INFO :  Kết nối MongoDB thành công 
+2025-09-08 08:46:06:358 INFO :  Server đang chạy tại http://localhost:3000 
+2025-09-08 08:48:45:980 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 08:48:46:109 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 08:49:12:133 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 08:49:12:374 INFO :  Lấy danh sách ngân hàng thành công: 1/1 ngân hàng 
+2025-09-08 08:49:34:700 WARN :  Tạo ngân hàng thất bại: Đã tồn tại ngân hàng với tên "123" hoặc số điện thoại "0854060604" 
